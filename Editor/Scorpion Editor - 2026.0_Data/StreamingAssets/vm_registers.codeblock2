@@ -82,6 +82,7 @@ Variable word SpawnArea_X=0 //Left side of spawn area
 Variable word SpawnArea_Y=0 //Top of spawn area
 Variable word SpawnArea_Width=0 //Right of spawn area
 Variable word SpawnArea_Height=0 //Bottom of spawn area
+Variable word SpawnEnabled=true //If level spawning is enabled or not
 Variable word RecycleDistance=16 //How far away from the spawn area do actors begin to be recycled?
 Variable word Breakpoint=0 //If breakpoint enabled. Does nothing if not in debug mode.
 Variable word Autonum=0x8000 //Used to generate unique ids for each spawned actor.
@@ -132,4 +133,3 @@ Array byte NumBuffer[10] //Reserved memory for number strings
 [neogeo] Variable word Neo_BG_SpriteBudget=64 //Budget for background sprites (behind the tileset)
 [neogeo] Variable word Neo_FG_SpriteBudget=32 //Budget for foreground sprites (in front of the foreground tileset)
 [neogeo] Array byte NeoGeoMiscData[384]
-
