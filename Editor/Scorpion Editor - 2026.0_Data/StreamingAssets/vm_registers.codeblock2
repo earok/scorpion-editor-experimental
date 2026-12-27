@@ -118,6 +118,7 @@ Variable fraction Scroll_Speed_Y=0 //The auto scroll speed on Y
 Variable byte Warn_Frameskip=0 //Set this to true if you want the screen to flash whenever it drops below 50/60 hz
 Variable byte CacheEnabled=true //Disable this to prevent storing assets in cache for quick reloading
 Variable word All_Buttons=0 //Every controller's currently pressed buttons
+Variable word All_Buttons_Hit=0 //Every controller's just pressed buttons
 Array byte Port[2] //Device ports
 Variable fraction IsometricScale=0 //For racing car controllers, isometric scale determines how much of an effect Y has
 Variable long PredrawHandler=0 //Set this to a codeblock you want to run after logic but before rendering

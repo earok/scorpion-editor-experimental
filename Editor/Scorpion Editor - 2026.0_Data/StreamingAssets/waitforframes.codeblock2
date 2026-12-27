@@ -10,10 +10,11 @@ ElseIf wait < 0
     While wait < 0
         Advanced RefreshFrame
         Set wait=wait + 1
-        If keyboardrawcode == 0x40 //Player has hit spacebar
-            Set wait=0
-        ElseIf control1_buttons //Player has hit fire
-            Set wait=0
+        [amiga_all] If keyboardrawcode == 0x40 //Player has hit spacebar
+            [amiga_all] set wait = 0x7FFF //Special value for interrupted
+        [amiga_all] End
+        If all_buttons & mask_truebuttons //Any player is pressing a button
+            set wait = 0x7FFF //Special value for interrupted
         End
     End
     GoSub waitforfireup
